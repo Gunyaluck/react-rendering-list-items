@@ -1,0 +1,115 @@
+.App {
+  min-height: 100vh;
+  background-color: white;
+}
+
+.movie-list-section {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
+.section-title {
+  width: 323px;
+  height: 18px;
+  position: relative;
+  top: 69px;
+  left: 360px;
+  opacity: 1;
+  font-family: Kanit, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  /* background: #000000; */
+  color: #000000;
+  margin: 0;
+}
+
+.movies-container {
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+  position: relative;
+}
+
+.movie-card-wrapper {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  top: 157px;
+  left: 300px;
+  border-radius: 10px;
+  opacity: 1;
+}
+
+.movie-card {
+  display: flex;
+  gap: 1.5rem;
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 100%;
+}
+
+
+.movie-image {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: black;
+  font-family: Kanit, sans-serif;
+}
+
+.movie-detail {
+  margin: 0;
+  font-family: Kanit, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.movie-detail-genres {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.movie-detail strong {
+  font-weight: 400;
+}
+
+.genres-container {
+  display: inline-flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.genre-tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background-color: #ffcc99;
+  color: black;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
